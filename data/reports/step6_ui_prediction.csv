@@ -1,0 +1,2 @@
+soil_moisture_pct,temperature_c,humidity_pct,rainfall_mm,soil_ph,ann_prediction,ann_label,baseline_prediction,baseline_label,methods_agree,comparison,notice
+73.89,2.46,30.33,35.85,5.92,0,Irrigation not required (model class 0),0,Irrigation not required (model class 0),True,ANN and baseline agree on this input.,"Decision-support demonstration only. The current dataset and small Step 3 test split do not establish field accuracy. Check crop, soil, weather and local irrigation requirements before applying water."
