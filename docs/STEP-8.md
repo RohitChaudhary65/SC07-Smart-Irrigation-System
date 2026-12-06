@@ -114,3 +114,29 @@ LinkedIn showcase post URL: Pending publication.
 ## 10. Completion Statement
 
 This document records the final project implementation, testing history, known limitations and handover information. Final showcase evidence, public links and portal submission must be added after they are actually completed.
+
+## 9. Public Deployment and Live Demo
+
+- Deployment platform: Streamlit Community Cloud
+- Public application: https://sc07-smart-irrigation.streamlit.app/
+- Deployment branch: step-8-final-showcase
+- Main application file: app.py
+- Deployment status: Successfully deployed and opened publicly.
+
+### Live Prediction Verification
+
+Test input:
+- Soil moisture: 73.89%
+- Temperature: 2.46°C
+- Relative humidity: 30.33%
+- Rainfall: 35.85 mm
+- Soil pH: 5.92
+
+Observed result:
+- ANN output: Class 0 - Irrigation not required
+- Step 4 baseline: Class 0 - Irrigation not required
+- Agreement: True
+
+Evidence: docs/evidence/step8/live-demo-prediction.png
+
+This is a prototype demonstration and does not establish real-world field accuracy.
