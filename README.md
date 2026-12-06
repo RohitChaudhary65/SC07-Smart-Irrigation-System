@@ -119,3 +119,20 @@ The editable report source is:
 ## Project Status
 
 The project includes a Streamlit Product V1, ANN prediction, threshold baseline comparison, input validation, automated tests, and final documentation.
+
+## Final Presentation
+
+The final project presentation is available in both editable PowerPoint and PDF formats.
+
+- PowerPoint: `presentation/SC07_Final_Presentation.pptx`
+- PDF: `presentation/SC07_Final_Presentation.pdf`
+
+The presentation covers:
+- Problem statement and project objectives
+- Dataset and input features
+- ANN model and threshold baseline methodology
+- Testing results and observations
+- Product demonstration and limitations
+- Future scope and team contributions
+
+**Note:** The current Product V1 executes an ANN model and a threshold-based baseline. A complete fuzzy logic controller and real-world irrigation hardware integration remain future work.
